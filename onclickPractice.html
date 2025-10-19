@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function add(){
+        let target=document.getElementById("target");
+        let newChild=document.createElement("p");
+        target.appendChild(newChild);
+        newChild.innerHTML="클릭하면 사라집니다";
+        newChild.addEventListener("click",function(){
+            //this.parentNode.removeChild(this);
+            this.remove();
+        })
+    }
+</script>
+<body>
+    <header>
+        <h3>append 연습</h3><hr>
+    </header>
+    <main>
+        <section>
+            <article>
+                <p onclick="add()">클릭하면 객체가 생성됩니다</p>
+                <hr>
+                <div id="target">
+                </div>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
