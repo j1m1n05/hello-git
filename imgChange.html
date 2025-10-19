@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이미지 바꾸기</title>
+</head>
+<script>
+    function show(){
+        let normal=document.getElementById("normal1");
+        let thumb=document.getElementById("thumb1");
+        let walk=document.getElementById("walk1");
+        let target=document.getElementById("target");
+
+        normal.addEventListener("change",function(){
+            if(this.checked)
+                target.src="img/valt.webp";
+        })
+        thumb.addEventListener("change",function(){
+            if(this.checked)
+                target.src="img/IMG_9822.PNG";
+        })
+        walk.addEventListener("change",function(){
+            if(this.checked)
+                target.src="img/Vault_boy_Walk.webp";
+        })
+
+        let target1=document.getElementById("target1");
+        let drop=document.getElementById("vault");
+        drop.addEventListener("change",function(){
+            let value=drop.value;
+            if(value=="normal"){
+                target1.src="img/valt.webp";
+            }
+            else if(value=="thumb"){
+                target1.src="img/IMG_9822.PNG";
+            }
+            else if(value=="walk"){
+                target1.src="img/Vault_boy_Walk.webp";
+            }
+        })
+    }
+</script>
+<body onload="show()">
+    <header>
+        <h1>이미지 바꾸기 연습</h1>
+        <hr>
+    </header>
+    <main>
+        <section>
+            <label><input type="radio" name="image" id="normal1">normal</label>
+            <label><input type="radio" name="image" id="thumb1">thumb</label>
+            <label><input type="radio" name="image" id="walk1">walk</label><br>
+            <img id="target" style="width: 300px; height: 300px;"></img>
+            <br><br><hr>
+        </section>
+        <section>
+            <lable>선택</lable>
+            <select id="vault" >
+                <option value="">선택</option>
+                <option value="normal">normal</option>
+                <option value="thumb">thumb</option>
+                <option value="walk">walk</option>
+            </select><br>
+            <img id="target1" style="width: 300px; height: 300px;"></img>
+        </section>
+    </main>
+</body>
+</html>
