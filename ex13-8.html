@@ -11,6 +11,9 @@
     <div>1에서 10까지의 합은 <span id="sum"></span></div>
     <script>
         var addWorker =new Worker("add1to10.js");
+        addWorker.onmessage = function(e){
+            document.getElementById("sum").innerHTML=e.data;
+        }
     </script>
 </body>
 </html>
