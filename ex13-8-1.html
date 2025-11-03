@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="from">~
+    <input type="text" name="" id="to">=
+    <input type="text" name="" id="result">
+    <input type="button" value="add" name="" id="" onclick="send()">
+    <script>
+        let addWorker=new Worker("add.js");
+        function send(){
+            let parameters={
+                from:document.getElementById("from").value,
+                to:document.getElementById("to").value
+            }
+            addWorker.postMessage(parameters);
+        }
+        addWorker.onmessage=function(e){
+            document.getElementById("result").value=e.data;
+        }
+    </script>
+</body>
+</html>
