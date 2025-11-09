@@ -1,0 +1,51 @@
+# OS 관련
+.DS_Store
+Thumbs.db
+
+# 로그 파일
+*.log
+
+# 환경 변수 파일
+.env
+
+# 빌드 및 배포 폴더
+/dist
+/build
+/out
+
+# 의존성 폴더
+node_modules/
+
+# IDE 설정 파일
+.vscode/
+.idea/
+*.iml
+
+# 캐시 및 임시 파일
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# 백업 및 임시 파일
+*.orig
+*.rej
+
+# 이미지 파일 (Git에 포함하지 않음)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.svg
+*.webp
+*.ico
+
+# 미디어 파일 (선택적 — 원하면 지워도 됨)
+*.mp4
+*.mp3
+*.wav
+*.ogg
+*.avi
+*.mov
+*.mkv
